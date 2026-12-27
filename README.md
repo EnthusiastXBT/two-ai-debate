@@ -26,4 +26,4 @@ It takes about a minute. A real run is in [`debate.md`](debate.md).
 2. New chat, Sonnet: *"Another AI wrote this. Find its weakest point. Check the maths. Name one fact I must look up myself."*
 3. Write down the most you can lose.
 
-Made with Claude Code by [@alpha404ai](https://x.com/alpha404ai).
+Made with Claude Code by [@EnthusiastXBT](https://x.com/EnthusiastXBT).
